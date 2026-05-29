@@ -1,0 +1,57 @@
+C:
+  fields:
+    comment:
+      index: 2
+  target: Comment
+H:
+  fields:
+    date_time:
+      index: 6
+    message_id:
+      index: 2
+    receiving_app:
+      index: 4
+    sending_app:
+      index: 3
+  target: Header
+L:
+  fields: {}
+  target: Terminator
+O:
+  fields:
+    order_id:
+      index: 2
+    test_code:
+      index: 3
+      transformation: uppercase
+  target: Order
+P:
+  fields:
+    birth_date:
+      index: 6
+    patient_id:
+      index: 2
+      transformation: strip
+    patient_name:
+      index: 4
+    sex:
+      index: 7
+  target: Patient
+R:
+  fields:
+    reference_range:
+      index: 5
+    result_status:
+      index: 6
+    test_code:
+      index: 2
+      transformation: uppercase
+    unit:
+      index: 4
+    value:
+      index: 3
+      range:
+      - 0
+      - 1000
+      type: float
+  target: LaboratoryResult

@@ -1,0 +1,9 @@
+{
+  "host": "localhost",
+  "port": 3307,
+  "user": "root",
+  "password": "SBS!.Wisdom",
+  "database": "machine_data",
+  "machine_name": "PentraC400_603CAC200",
+  "machine_serial": "603CAC200"
+}

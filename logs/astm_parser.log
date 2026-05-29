@@ -1,0 +1,32 @@
+2026-04-28 10:46:32 | INFO     | AdapterEngine   | Successfully loaded adapter: tmpsrmb_hcs v1.0
+2026-04-28 10:46:32 | DEBUG    | AdapterEngine   | No target for R, using default: Result
+2026-04-28 10:46:32 | DEBUG    | ASTMParser      | Extracted frame 1, length: 16 bytes
+2026-04-28 10:46:32 | DEBUG    | AdapterEngine   | Component parser initialized: repeat='\', component='^', sub='&', escape='\'
+2026-04-28 10:52:30 | INFO     | AdapterEngine   | Successfully loaded adapter: tmph51dj07o v1.0
+2026-04-28 10:52:30 | DEBUG    | AdapterEngine   | No target for R, using default: Result
+2026-04-28 10:52:30 | DEBUG    | ASTMParser      | Extracted frame 1, length: 16 bytes
+2026-04-28 10:52:30 | DEBUG    | AdapterEngine   | Component parser initialized: repeat='\', component='^', sub='&', escape='\'
+2026-04-28 10:56:55 | INFO     | AdapterEngine   | Successfully loaded adapter: tmpkg_7befw v1.0
+2026-04-28 10:56:55 | DEBUG    | AdapterEngine   | No target for R, using default: Result
+2026-04-28 10:56:55 | DEBUG    | ASTMParser      | Extracted frame 1, length: 16 bytes
+2026-04-28 10:56:56 | DEBUG    | AdapterEngine   | Component parser initialized: repeat='\', component='^', sub='&', escape='\'
+2026-04-28 11:01:59 | INFO     | AdapterEngine   | Successfully loaded adapter: tmp9d_61g35 v1.0
+2026-04-28 11:01:59 | DEBUG    | AdapterEngine   | No target for R, using default: Result
+2026-04-28 11:01:59 | DEBUG    | ASTMParser      | Extracted frame 1, length: 16 bytes
+2026-04-28 11:01:59 | DEBUG    | AdapterEngine   | Component parser initialized: repeat='\', component='^', sub='&', escape='\'
+2026-04-28 11:06:53 | INFO     | AdapterEngine   | Successfully loaded adapter: tmpz6t_2tdo v1.0
+2026-04-28 11:06:53 | DEBUG    | AdapterEngine   | No target for R, using default: Result
+2026-04-28 11:06:54 | DEBUG    | ASTMParser      | Extracted frame 1, length: 16 bytes
+2026-04-28 11:06:54 | DEBUG    | AdapterEngine   | Component parser initialized: repeat='\', component='^', sub='&', escape='\'
+2026-04-28 11:29:36 | INFO     | AdapterEngine   | Successfully loaded adapter: tmpx91ozqgp v1.0
+2026-04-28 11:29:37 | DEBUG    | ASTMParser      | Extracted frame 1, length: 16 bytes
+2026-04-28 11:29:37 | DEBUG    | AdapterEngine   | Component parser initialized: repeat='\', component='^', sub='&', escape='\'
+2026-04-28 11:50:26 | INFO     | AdapterEngine   | Successfully loaded adapter: tmp76ytc1mt v1.0
+2026-04-28 11:50:26 | DEBUG    | ASTMParser      | Extracted frame 1, length: 16 bytes
+2026-04-28 11:50:26 | DEBUG    | AdapterEngine   | Component parser initialized: repeat='\', component='^', sub='&', escape='\'
+2026-04-28 11:51:23 | INFO     | AdapterEngine   | Successfully loaded adapter: tmp0e9pwdc3 v1.0
+2026-04-28 11:51:23 | DEBUG    | ASTMParser      | Extracted frame 1, length: 16 bytes
+2026-04-28 11:51:23 | DEBUG    | AdapterEngine   | Component parser initialized: repeat='\', component='^', sub='&', escape='\'
+2026-04-28 11:51:49 | INFO     | AdapterEngine   | Successfully loaded adapter: tmpuw5mnzfn v1.0
+2026-04-28 11:51:49 | DEBUG    | ASTMParser      | Extracted frame 1, length: 16 bytes
+2026-04-28 11:51:49 | DEBUG    | AdapterEngine   | Component parser initialized: repeat='\', component='^', sub='&', escape='\'

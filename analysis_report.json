@@ -1,0 +1,262 @@
+{
+  "timestamp": "2026-04-28 11:37:48",
+  "file_path": "astm_parser_gui.py",
+  "total_lines": 2537,
+  "score": 0,
+  "metrics": {
+    "total_lines": 2537,
+    "lines_of_code": 1868,
+    "comment_lines": 288,
+    "blank_lines": 381,
+    "comment_ratio": 0.11351990540007884,
+    "classes": 14,
+    "functions": 59
+  },
+  "issues": [
+    {
+      "severity": "ERROR",
+      "category": "Structure",
+      "location": "Class AdapterEngine",
+      "message": "Missing required method: _validate_and_convert",
+      "suggestion": "Implement _validate_and_convert in AdapterEngine"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 332",
+      "message": "Line exceeds 100 characters (111)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 355",
+      "message": "Line exceeds 100 characters (135)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 377",
+      "message": "Line exceeds 100 characters (106)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 395",
+      "message": "Line exceeds 100 characters (114)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 403",
+      "message": "Line exceeds 100 characters (115)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 419",
+      "message": "Line exceeds 100 characters (109)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 656",
+      "message": "Line exceeds 100 characters (112)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 695",
+      "message": "Line exceeds 100 characters (111)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 862",
+      "message": "Line exceeds 100 characters (103)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 887",
+      "message": "Line exceeds 100 characters (109)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 896",
+      "message": "Line exceeds 100 characters (107)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 940",
+      "message": "Line exceeds 100 characters (109)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 998",
+      "message": "Line exceeds 100 characters (105)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 1174",
+      "message": "Line exceeds 100 characters (106)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 1232",
+      "message": "Line exceeds 100 characters (101)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 1306",
+      "message": "Line exceeds 100 characters (115)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 1553",
+      "message": "Line exceeds 100 characters (102)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 1650",
+      "message": "Line exceeds 100 characters (102)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 1768",
+      "message": "Line exceeds 100 characters (105)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 1771",
+      "message": "Line exceeds 100 characters (106)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 1774",
+      "message": "Line exceeds 100 characters (107)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 1900",
+      "message": "Line exceeds 100 characters (101)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 1962",
+      "message": "Line exceeds 100 characters (103)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 1974",
+      "message": "Line exceeds 100 characters (101)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 1979",
+      "message": "Line exceeds 100 characters (106)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 2320",
+      "message": "Line exceeds 100 characters (117)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 2321",
+      "message": "Line exceeds 100 characters (101)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "WARNING",
+      "category": "PEP8",
+      "location": "Line 2455",
+      "message": "Line exceeds 100 characters (105)",
+      "suggestion": "Break long lines into multiple lines"
+    },
+    {
+      "severity": "CRITICAL",
+      "category": "Logic",
+      "location": "AdapterEngine",
+      "message": "Missing type conversion method",
+      "suggestion": "Implement _validate_and_convert to handle float/int/bool conversion"
+    },
+    {
+      "severity": "INFO",
+      "category": "Testing",
+      "location": "Global",
+      "message": "Complex GUI dependency 'QApplication' may need mocking",
+      "suggestion": "Consider using unittest.mock for GUI tests"
+    },
+    {
+      "severity": "INFO",
+      "category": "Testing",
+      "location": "Global",
+      "message": "Complex GUI dependency 'QMainWindow' may need mocking",
+      "suggestion": "Consider using unittest.mock for GUI tests"
+    },
+    {
+      "severity": "INFO",
+      "category": "Testing",
+      "location": "Global",
+      "message": "Complex GUI dependency 'QFileDialog' may need mocking",
+      "suggestion": "Consider using unittest.mock for GUI tests"
+    },
+    {
+      "severity": "SUGGESTION",
+      "category": "Memory",
+      "location": "String concatenation",
+      "message": "String concatenation in loop may be inefficient",
+      "suggestion": "Use list.append() and ''.join() instead"
+    },
+    {
+      "severity": "CRITICAL",
+      "category": "Specific Bug",
+      "location": "AdapterEngine.apply_adapter",
+      "message": "Inheritance may fail: type not preserved when overriding index only",
+      "suggestion": "Add self._get_field_type() to retrieve type from base adapter for simple configs"
+    }
+  ]
+}

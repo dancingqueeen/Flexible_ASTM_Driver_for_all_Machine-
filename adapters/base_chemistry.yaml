@@ -1,0 +1,38 @@
+P:
+  fields:
+    birth_date:
+      index: 6
+      semantic_rules:
+        content_type: date
+    patient_id:
+      index: 2
+      required: true
+      transformation: strip
+    patient_name:
+      index: 4
+      required: true
+      semantic_rules:
+        content_type: name
+        pattern: ^[A-Za-z\^]+$
+  target: Patient
+R:
+  fields:
+    test_code:
+      index: 2
+      required: true
+      transformation: uppercase
+    unit:
+      fallback_value: N/A
+      index: 4
+    value:
+      index: 3
+      range:
+      - 0
+      - 1000
+      required: true
+      type: float
+  target: LaboratoryResult
+__metadata__:
+  description: Base adapter with semantic validation
+  schema_version: '1.0'
+  version: 1.0.0

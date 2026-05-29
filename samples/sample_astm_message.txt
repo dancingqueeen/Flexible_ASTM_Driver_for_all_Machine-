@@ -1,0 +1,7 @@
+H|\^&|||Chemistry Analyzer|||20240115143000|||P
+P|1||12345||SMITH^JOHN||1965-01-15|M
+O|1|ORD001|NA|Sodium
+R|1|NA|142|mmol/L|135-145|F
+R|2|K|4.5|mmol/L|3.5-5.0|F
+L|1|N
+

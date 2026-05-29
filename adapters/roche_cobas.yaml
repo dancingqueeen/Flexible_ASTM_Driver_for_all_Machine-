@@ -1,0 +1,8 @@
+R:
+  fields:
+    test_code:
+      index: 3
+__metadata__:
+  description: Roche Cobas specific overrides
+  inherits: base_chemistry
+  version: 2.0.0

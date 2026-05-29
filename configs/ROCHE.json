@@ -1,0 +1,33 @@
+{
+  "name": "ROCHE",
+  "version": "1.0",
+  "instrument_signatures": [
+    "ROCHE",
+    "COBAS",
+    "cobas",
+    "^GLU",
+    "^NA"
+  ],
+  "test_code_mappings": {
+    "GLU": "GLU",
+    "GLUCOSE": "GLU",
+    "CHOL": "CHOL",
+    "CHOLESTEROL": "CHOL",
+    "HDL": "HDL",
+    "LDL": "LDL"
+  },
+  "unit_mappings": {
+    "MMOL/L": "mmol/L",
+    "MG/DL": "mg/dL"
+  },
+  "flag_meanings": {
+    "H": "Above reference",
+    "L": "Below reference",
+    "N": "Normal"
+  },
+  "timestamp_formats": [
+    "%Y%m%d%H%M%S",
+    "%Y-%m-%d %H:%M:%S"
+  ],
+  "saved_at": "2026-04-27T14:23:27.447100"
+}

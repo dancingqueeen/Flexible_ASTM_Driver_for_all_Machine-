@@ -1,0 +1,43 @@
+{
+  "name": "EXIAS",
+  "version": "2.0",
+  "instrument_signatures": [
+    "EXIAS",
+    "e1-",
+    "^^^",
+    "O|1|"
+  ],
+  "test_code_mappings": {
+    "NA": "Na",
+    "NA+": "Na",
+    "SODIUM": "Na",
+    "K": "K",
+    "K+": "K",
+    "POTASSIUM": "K",
+    "CL": "Cl",
+    "CHLORIDE": "Cl",
+    "CA": "Ca",
+    "CALCIUM": "Ca",
+    "GLU": "GLU",
+    "GLUCOSE": "GLU",
+    "HGB": "HGB",
+    "HEMOGLOBIN": "HGB",
+    "PLT": "PLT",
+    "PLATELET": "PLT"
+  },
+  "unit_mappings": {
+    "MMOL/L": "mmol/L",
+    "MG/DL": "mg/dL",
+    "G/L": "g/L"
+  },
+  "flag_meanings": {
+    "H": "High",
+    "L": "Low",
+    "HH": "Critically High",
+    "LL": "Critically Low"
+  },
+  "timestamp_formats": [
+    "%Y%m%d%H%M%S"
+  ],
+  "saved_at": "2026-04-27T14:23:27.445835"
+}
